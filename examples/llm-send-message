@@ -6,7 +6,7 @@
   </subroutine>
 
   <llm execute="true" validate="true" autocorrect="true">
-    send a message to Zhi Wang with the content "Good Morning!"
+    send a message to Zhi Wang with the content "Good Afternoon!"
   </llm>
 
 </dirac>
