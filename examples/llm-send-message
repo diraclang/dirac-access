@@ -1,0 +1,12 @@
+<dirac>
+  <subroutine name="send-message" description="Send a message to a recipient" param-to="string:required:Recipient of the message::Zhi Wang" param-message="string:required:Message content::Bon Giogno" >
+  
+      <system>MESSAGES_PID=$(ps aux | grep 'Messages.app/Contents/MacOS/Messages' | grep -v grep | awk '{print $2}'); curl -X POST "http://localhost:3030/api/messages/$MESSAGES_PID/send-to" -H "Content-Type: application/json" -d '{"channelName":"<variable name="to" />", "message":"<variable name="message" />"}'</system>
+
+  </subroutine>
+
+  <llm execute="true" validate="true" autocorrect="true">
+    send a message to Zhi Wang with the content "Good Morning!"
+  </llm>
+
+</dirac>
