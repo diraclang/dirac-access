@@ -1,0 +1,42 @@
+{
+  "name": "@dirac-lang/access",
+  "version": "0.1.0",
+  "description": "macOS Accessibility API bridge for Dirac - exposes system accessibility APIs as RESTful service",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/server.ts src/index.ts --format esm --dts --clean",
+    "dev": "tsup src/server.ts src/index.ts --format esm --dts --watch",
+    "start": "node dist/server.js",
+    "rebuild": "node-gyp rebuild"
+  },
+  "keywords": [
+    "dirac",
+    "accessibility",
+    "macos",
+    "a11y",
+    "automation"
+  ],
+  "author": "Dirac Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-addon-api": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "tsup": "^8.0.1",
+    "node-gyp": "^10.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "os": [
+    "darwin"
+  ]
+}
